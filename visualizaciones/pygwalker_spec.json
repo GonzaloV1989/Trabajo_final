@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Costo promedio por servicio",
+    "width": 620,
+    "height": 340,
+    "mark": "bar",
+    "encoding": {
+      "x": {
+        "field": "SERVICIO",
+        "type": "nominal",
+        "sort": "-y"
+      },
+      "y": {
+        "field": "COSTO",
+        "type": "quantitative",
+        "aggregate": "mean"
+      },
+      "color": {
+        "field": "SERVICIO",
+        "type": "nominal"
+      }
+    }
+  },
+  {
+    "title": "Costo promedio por departamento",
+    "width": 620,
+    "height": 340,
+    "mark": "bar",
+    "encoding": {
+      "x": {
+        "field": "DEPARTAMENTO",
+        "type": "nominal",
+        "sort": "-y"
+      },
+      "y": {
+        "field": "COSTO",
+        "type": "quantitative",
+        "aggregate": "mean"
+      }
+    }
+  }
+]
