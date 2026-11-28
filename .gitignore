@@ -10,6 +10,9 @@ __pycache__/
 # el zip original va en kaggle
 *.zip
 
+# la base de datos va en kaggle (se regenera con el notebook 01)
+*.db
+
 # windows / vscode
 Thumbs.db
 desktop.ini
